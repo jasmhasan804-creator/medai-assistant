@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#12334a">
+<title>MedAI - المساعد الطبي الذكي</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f3f6fa;
+ color:#183247;
+}
+header{
+ background:#12334a;
+ color:white;
+ padding:25px 20px;
+ border-radius:0 0 22px 22px;
+}
+header h1{margin:10px 0;font-size:25px}
+header p{color:#d4e6f0;font-size:14px}
+.container{padding:18px}
+.welcome{
+ background:white;
+ border-radius:16px;
+ padding:20px;
+ margin-bottom:20px;
+ box-shadow:0 3px 12px #0000000b;
+}
+.welcome h2{font-size:19px}
+.grid{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px;
+}
+.card{
+ background:white;
+ border-radius:15px;
+ padding:18px 12px;
+ min-height:125px;
+ border:1px solid #e5edf3;
+ cursor:pointer;
+}
+.card .ico{font-size:27px}
+.card h3{font-size:15px;margin:12px 0 5px}
+.card p{font-size:12px;color:#718393;line-height:1.6}
+.card:active{background:#eaf5fa}
+.section-title{font-size:18px;margin:20px 0 14px}
+.notice{
+ background:#e7f4fa;
+ padding:15px;
+ border-radius:12px;
+ color:#285b75;
+ font-size:13px;
+ line-height:1.8;
+ margin-top:20px;
+}
+footer{
+ text-align:center;
+ color:#8293a1;
+ font-size:12px;
+ padding:25px;
+}
+button{
+ background:#147ca5;
+ color:white;
+ border:0;
+ padding:12px 18px;
+ border-radius:9px;
+ font-size:14px;
+ cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div>🩺 MEDICAL AI</div>
+ <h1>MedAI Assistant</h1>
+ <p>المساعد الطبي الذكي</p>
+ <p>منصة ذكية للمعلومات الطبية وإدارة السجلات الصحية</p>
+</header>
+
+<main class="container">
+
+ <section class="welcome">
+  <h2>مرحباً بك في MedAI</h2>
+  <p>منصة طبية مدعومة بالذكاء الاصطناعي
+  للمساعدة في فهم المعلومات الصحية والتحاليل الطبية.</p>
+  <button onclick="showMessage('سيتم تجهيز نظام الاستشارات الطبية في المرحلة القادمة.')">
+  ابدأ الآن
+  </button>
+ </section>
+
+ <h2 class="section-title">الخدمات الطبية</h2>
+
+ <section class="grid">
+
+  <div class="card" onclick="showMessage('قسم ملفات المرضى قيد التطوير.')">
+   <div class="ico">👥</div>
+   <h3>ملفات المرضى</h3>
+   <p>إدارة الملفات والسجلات الطبية.</p>
+  </div>
+
+  <div class="card" onclick="showMessage('قسم تحليل المختبر قيد التطوير.')">
+   <div class="ico">🧪</div>
+   <h3>تحليل المختبر</h3>
+   <p>قراءة نتائج التحاليل الطبية.</p>
+  </div>
+
+  <div class="card" onclick="showMessage('قسم الاستشارات قيد التطوير.')">
+   <div class="ico">🩺</div>
+   <h3>الاستشارات الطبية</h3>
+   <p>معلومات طبية متعددة التخصصات.</p>
+  </div>
+
+  <div class="card" onclick="showMessage('قسم الأدوية قيد التطوير.')">
+   <div class="ico">💊</div>
+   <h3>دليل الأدوية</h3>
+   <p>معلومات الأدوية والاحتياطات.</p>
+  </div>
+
+  <div class="card" onclick="showMessage('قسم المتابعة قيد التطوير.')">
+   <div class="ico">📊</div>
+   <h3>متابعة الحالات</h3>
+   <p>متابعة النتائج والتطورات الصحية.</p>
+  </div>
+
+  <div class="card" onclick="showMessage('قسم التقارير قيد التطوير.')">
+   <div class="ico">📋</div>
+   <h3>التقارير الطبية</h3>
+   <p>إنشاء التقارير الطبية وحفظها.</p>
+  </div>
+
+ </section>
+
+ <div class="notice">
+  <strong>تنبيه طبي:</strong>
+  المعلومات المقدمة من الذكاء الاصطناعي
+  لا تغني عن التشخيص والفحص لدى الطبيب المختص.
+ </div>
+
+</main>
+
+<footer>
+ MedAI Assistant © 2026
+ <br><br>
+ منصة المساعد الطبي الذكي
+</footer>
+
+<script>
+function showMessage(message){
+ alert(message);
+}
+</script>
+
+</body>
+</html>
